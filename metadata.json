@@ -1,0 +1,6 @@
+{
+  "name": "Pulse Booking Directory – Conflict-Free Appointment Engine",
+  "description": "A conflict-free appointment scheduling platform with interactive daily, weekly, and monthly calendars, client directory, status management, and localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
